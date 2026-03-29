@@ -1,32 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>For a quiet moment…</title>
+    <title>For a Quiet Moment</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="container">
-    <h1>Hey Aiya 😏</h1>
-
-    <p id="message">Welcome to Seychelles, Mr. Independent 🌍</p>
-
-    <button onclick="nextMessage()">Next</button>
-
-    <br><br>
-
-    <button onclick="showSecret()">Click if you're feeling low 💙</button>
-
-    <p id="secret" style="display:none;">
-        You’re not alone… I’m always here for you ❤️ <br> - Loku Nanga
-    </p>
+<div class="lock-screen" id="lockScreen">
+    <h2>🔒 Just for you</h2>
+    <input type="password" id="passwordInput" placeholder="Enter something special..." />
+    <button onclick="checkPassword()">Unlock</button>
 </div>
 
-<audio autoplay loop>
-    <source src="music.mp3" type="audio/mpeg">
-</audio>
+<div class="main-content" id="mainContent">
+    <h1>Hey Aiya 💙</h1>
+
+    <div class="buttons">
+        <button onclick="showMessage('lonely')">Feels Lonely</button>
+        <button onclick="showMessage('tired')">Feels Exhausted</button>
+        <button onclick="showMessage('overwhelmed')">Feels Overwhelmed</button>
+    </div>
+
+    <div id="storyContainer"></div>
+</div>
 
 <script src="script.js"></script>
+
 </body>
 </html>
